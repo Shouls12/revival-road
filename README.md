@@ -40,4 +40,6 @@ After that the game updates itself. When there's a new version, a small card sho
 
 This is an early test version. Things will change, prices will move around, and something will probably break. If it does, [open an issue](../../issues) and say what you were doing when it happened. A screenshot helps a lot.
 
+Want to know what's coming? There's a [roadmap](ROADMAP.md) with everything I still want to add.
+
 The source isn't here, only the game.
