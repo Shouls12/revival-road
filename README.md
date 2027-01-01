@@ -65,16 +65,20 @@ After that the game updates itself. When there's a new version, a small card sho
 
 ## Is it safe?
 
-Fair question. You're downloading an unsigned game from a stranger. So I put the programs from version 0.4.0 through VirusTotal, which runs them past dozens of virus scanners. On January 1, 2027 it said:
+Fair question. You're downloading an unsigned game from a stranger. So I put the programs from version 0.4.1 through VirusTotal, which runs them past dozens of virus scanners. On January 1, 2027 it said:
 
 | Program | Flagged by | SHA-256 |
 | --- | --- | --- |
-| Windows, `RevivalRoad.exe` | [2 of 69](https://www.virustotal.com/gui/file/11b0f50ceb4a9738f5621422ac8d4a051dd44a81dba9ff9520bffa954919aecf) | `11b0f50ceb4a9738f5621422ac8d4a051dd44a81dba9ff9520bffa954919aecf` |
-| Windows installer, `RevivalRoad-Setup.exe` | [0 of 66](https://www.virustotal.com/gui/file/58aa77f0c2a72265d18c38e5aca606591ea13de3a6abf96596e38b8128fa18ad) | `58aa77f0c2a72265d18c38e5aca606591ea13de3a6abf96596e38b8128fa18ad` |
-| Linux, `RevivalRoad.x86_64` | [0 of 64](https://www.virustotal.com/gui/file/09edaf7f5c206058248e0d1444f77bd3e0bb44dc66ccc621ac2bf8dae0e8ab1d) | `09edaf7f5c206058248e0d1444f77bd3e0bb44dc66ccc621ac2bf8dae0e8ab1d` |
-| Linux AppImage, `RevivalRoad-Linux.AppImage` | [0 of 63](https://www.virustotal.com/gui/file/90a58b8fc1b7867002030d83950e17ea0983f625ad5d7b8a0aa13b030b1cd80d) | `90a58b8fc1b7867002030d83950e17ea0983f625ad5d7b8a0aa13b030b1cd80d` |
+| Windows, `RevivalRoad.exe` | [2 of 69](https://www.virustotal.com/gui/file/5260f73248f8593c654843ef37009b63470dede68c5c4d3a9146754793bc4caa) | `5260f73248f8593c654843ef37009b63470dede68c5c4d3a9146754793bc4caa` |
+| Windows installer, `RevivalRoad-Setup.exe` | [0 of 64](https://www.virustotal.com/gui/file/96c1880876c94387c8c4a3ecc3fb8a29623d5f279262aa6bde969275f1a218ad) | `96c1880876c94387c8c4a3ecc3fb8a29623d5f279262aa6bde969275f1a218ad` |
+| Linux, `RevivalRoad.x86_64` | [0 of 64](https://www.virustotal.com/gui/file/620016ecfbaee4c1eb8f919c61bc0a6b0d96ebd0330a67593b0a889ad090e37f) | `620016ecfbaee4c1eb8f919c61bc0a6b0d96ebd0330a67593b0a889ad090e37f` |
+| Linux AppImage, `RevivalRoad-Linux.AppImage` | [1 of 63](https://www.virustotal.com/gui/file/e2e31fe00e6b6a823bcd8d81e6b551c5003230f20f8fbb7f4e235d35655a4f6f) | `e2e31fe00e6b6a823bcd8d81e6b551c5003230f20f8fbb7f4e235d35655a4f6f` |
 
-About those two on Windows: Gridinsoft says "Trojan.Heur!" and Trapmine says "Malicious.high.ml.score". Neither names a known virus. The first goes by suspicious-looking patterns, the second is a machine-learning guess. I compared the program with the official Godot 4.8 one it's built on, and the engine code is identical. What's different is the icon, the name and version, and the game itself. So I think they're false alarms, but a scan can't prove a game is safe, and neither can I. Have a look and decide for yourself.
+About those two on Windows: Gridinsoft says "Trojan.Heur!" and Trapmine says "Malicious.high.ml.score". Neither names a known virus. The first goes by suspicious-looking patterns, the second is a machine-learning guess. I compared the program with the official Godot 4.8 one it's built on, and the engine code is identical. What's different is the icon, the name and version, and the game itself. So I think they're false alarms.
+
+The Linux AppImage has one too since 0.4.1: Microsoft says "Trojan:Script/Wacatac.B!ml". Wacatac is a real kind of malware, but the "ml" at the end suggests a machine-learning guess. Inside, only the game program changed since the 0.4.0 AppImage, which had no flags, and it's the same program as in the Linux zip, which has none either. So I think that's a false alarm as well. If you'd rather skip it, take the zip.
+
+Still, a scan can't prove a game is safe, and neither can I. Have a look and decide for yourself.
 
 What the game does online: when it starts, and about once an hour while it's open, it asks this GitHub page if there's a new version. If there is and you click Update, it downloads it from here. It can also tell the Discord app on your own computer that you're playing, with your level and how many cars you have. You can switch that off in the settings. That's all. There's no mining, no account and no tracking, and your save stays on your computer. GitHub sees your IP address when the game checks, same as when you open this page.
 
