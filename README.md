@@ -14,13 +14,16 @@ There's also a whole island out there, with 400 different cars driving around on
 - **Keys & Thank You**, the dealership, for when you'd rather skip the rust.
 - **The Quarter Mile**, where you find out if the engine work was worth it.
 - **Fuel's Gold**, because race cars drink.
+- **Off the Hook**, the tow yard. Cars break down around town, and somebody has to go and get them.
 - Three car shows, for showing off.
 
 ![Rust in Peace, the junkyard](screenshots/junkyard.png)
 
-![Waiting for the green light at The Quarter Mile](screenshots/race.png)
+![A race at The Quarter Mile](screenshots/race.png)
 
 ![A car show at Polish Park](screenshots/car-show.png)
+
+![Off the Hook, the tow yard](screenshots/tow-yard.png)
 
 The island keeps its own time. A full day takes 20 minutes, and after dark the streetlights, windows and signs come on. The shop never closes. The weather turns too: rain, storms, fog and snow, with trees that change through the seasons. People drive differently in it, so expect more 4WD in the snow and no convertibles. If you only want sunshine, you can switch the weather off.
 
@@ -28,36 +31,52 @@ The island keeps its own time. A full day takes 20 minutes, and after dark the s
 
 ![The same streets in the snow](screenshots/snow.png)
 
-The streets are busier than they used to be. Traffic keeps to the lights, the police and the garbage truck make their rounds, and once you own a heavy-duty lift, big trucks start pulling in with jobs of their own.
+The streets are busier than they used to be. Traffic keeps to the lights, the police and the garbage truck make their rounds, and once you own a heavy-duty lift, big trucks start pulling in with jobs of their own. So do monster trucks, and the tractors and the combine from the farm. Now and then a motorcycle rides through town.
+
+![The farm, next to the airport](screenshots/farm.png)
 
 The rare currency is the gold 10mm socket, since nobody has ever managed to hold on to a normal one. You can only earn it by playing. There's nothing to buy, and the ads are fake ones for businesses in town.
+
+Each player gets four shops, so you can run one your way and try something else in the next. And there's a guide on the shop computer for when you forget what a tool does.
+
+![The shop computer](screenshots/computer.png)
 
 You'll also meet Ratchet. Ratchet has opinions. You can switch Ratchet off in the settings, but it feels a bit rude.
 
 ## Playing it
 
+**On Windows**, go to [Releases](../../releases/latest), download `RevivalRoad-Setup.exe` and open it. It puts the game in your Start menu, and on your desktop if you like. It doesn't need an administrator password.
+
+Played the zip version before? Run the installer once and your shop is already there. Then you can delete the old folder. If you remove the game later, your shop stays on your PC.
+
+Rather have a plain folder, or on Linux?
+
 1. Go to [Releases](../../releases/latest) and download the Windows or Linux zip.
 2. Unzip it somewhere normal, like your Documents or Games folder. Don't run it from inside the zip.
 3. Open RevivalRoad.
 
-Windows might say it doesn't recognize the app. That's because the game isn't signed. If you got it from this page, click **More info**, then **Run anyway**.
+**On Linux** there's also an AppImage, `RevivalRoad-Linux.AppImage`, with nothing to unzip. Open it with [Gear Lever](https://flathub.org/apps/it.mijorus.gearlever) and the game gets its own spot in your start menu. Or make it executable and run it. It updates itself too. Keep it in a folder of your own, like your home folder, so it can.
+
+Windows might say it doesn't recognize the app, for the installer and the zip alike. That's because the game isn't signed. If you got it from this page, click **More info**, then **Run anyway**.
 
 After that the game updates itself. When there's a new version, a small card shows up on the left. Your shop is saved separately, so updating won't touch it.
 
-**On Windows with 0.2.0 or 0.3.0?** Those two can miss updates on some PCs. If no card shows up, download the newest zip once and unzip it over the old folder. Your shop stays as it is.
+**Coming from 0.3.1 or older?** The save folder is called `Revival Road` now, it used to be `CartownRevived`. Your shop moves into the new main menu by itself, and the old file stays where it was as a backup. If no update card shows up, run the installer or download the newest zip once.
 
 ## Is it safe?
 
-Fair question. You're downloading an unsigned game from a stranger. So I put both programs from version 0.3.1 through VirusTotal, which runs them past dozens of virus scanners. On January 1, 2027 it said:
+Fair question. You're downloading an unsigned game from a stranger. So I put the programs from version 0.4.0 through VirusTotal, which runs them past dozens of virus scanners. On January 1, 2027 it said:
 
 | Program | Flagged by | SHA-256 |
 | --- | --- | --- |
-| Windows, `RevivalRoad.exe` | [2 of 69](https://www.virustotal.com/gui/file/ea49cb860ed719d6f3428edcb60a469d3e35e20b05869a3184fc37ea70c32ed7) | `ea49cb860ed719d6f3428edcb60a469d3e35e20b05869a3184fc37ea70c32ed7` |
-| Linux, `RevivalRoad.x86_64` | [0 of 64](https://www.virustotal.com/gui/file/c01b57ba5c6a6ade1420967183a0b2ae2ef34ac88be0aa7d2fea141972fc1b09) | `c01b57ba5c6a6ade1420967183a0b2ae2ef34ac88be0aa7d2fea141972fc1b09` |
+| Windows, `RevivalRoad.exe` | [2 of 69](https://www.virustotal.com/gui/file/11b0f50ceb4a9738f5621422ac8d4a051dd44a81dba9ff9520bffa954919aecf) | `11b0f50ceb4a9738f5621422ac8d4a051dd44a81dba9ff9520bffa954919aecf` |
+| Windows installer, `RevivalRoad-Setup.exe` | [0 of 66](https://www.virustotal.com/gui/file/58aa77f0c2a72265d18c38e5aca606591ea13de3a6abf96596e38b8128fa18ad) | `58aa77f0c2a72265d18c38e5aca606591ea13de3a6abf96596e38b8128fa18ad` |
+| Linux, `RevivalRoad.x86_64` | [0 of 64](https://www.virustotal.com/gui/file/09edaf7f5c206058248e0d1444f77bd3e0bb44dc66ccc621ac2bf8dae0e8ab1d) | `09edaf7f5c206058248e0d1444f77bd3e0bb44dc66ccc621ac2bf8dae0e8ab1d` |
+| Linux AppImage, `RevivalRoad-Linux.AppImage` | [0 of 63](https://www.virustotal.com/gui/file/90a58b8fc1b7867002030d83950e17ea0983f625ad5d7b8a0aa13b030b1cd80d) | `90a58b8fc1b7867002030d83950e17ea0983f625ad5d7b8a0aa13b030b1cd80d` |
 
 About those two on Windows: Gridinsoft says "Trojan.Heur!" and Trapmine says "Malicious.high.ml.score". Neither names a known virus. The first goes by suspicious-looking patterns, the second is a machine-learning guess. I compared the program with the official Godot 4.8 one it's built on, and the engine code is identical. What's different is the icon, the name and version, and the game itself. So I think they're false alarms, but a scan can't prove a game is safe, and neither can I. Have a look and decide for yourself.
 
-What the game does online: when it starts, it asks this GitHub page if there's a new version. If there is and you click Update, it downloads it from here. That's all. There's no mining, no account and no tracking, and your save stays on your computer. GitHub sees your IP address when the game checks, same as when you open this page.
+What the game does online: when it starts, and about once an hour while it's open, it asks this GitHub page if there's a new version. If there is and you click Update, it downloads it from here. It can also tell the Discord app on your own computer that you're playing, with your level and how many cars you have. You can switch that off in the settings. That's all. There's no mining, no account and no tracking, and your save stays on your computer. GitHub sees your IP address when the game checks, same as when you open this page.
 
 To check that you have the same file, unzip the game and run this in PowerShell, in the game's folder:
 
@@ -65,7 +84,7 @@ To check that you have the same file, unzip the game and run this in PowerShell,
 Get-FileHash RevivalRoad.exe
 ```
 
-On Linux it's `sha256sum RevivalRoad.x86_64`. The result should match the table.
+On Linux it's `sha256sum RevivalRoad.x86_64`, or `sha256sum RevivalRoad-Linux.AppImage` before its first update. The result should match the table.
 
 ## It's still being built
 

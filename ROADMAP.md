@@ -4,17 +4,12 @@ This is everything I want to do with Revival Road. It's a wish list more than a 
 
 I update this page with every new version.
 
-## Finished, coming in the next update
-
-Nothing is waiting right now. Day and night, weather and seasons, busier streets and heavy trucks all went into the latest version.
-
 ## Opening the closed places in town
 
 If you've clicked around the island, you've seen that some places aren't open yet. This is what they're for.
 
 - **Spare Me**, the parts warehouse. You'll keep your own stock of wheels, oil, filters and parts. Later you can add a parts department and supply other shops too.
-- **Off the Hook**, the tow yard. Buy a tow truck and go get cars that broke down around town, or sign a contract and have them brought to you.
-- **Easy Glider**, the powersports place. Motorcycles get their own mechanic route with their own tools and parts. So does small engine stuff: dirt bikes, go karts, golf carts and lawn mowers.
+- **Easy Glider**, the powersports place. Motorcycles get their own mechanic route with their own tools and parts. So does small engine stuff: dirt bikes, go karts, golf carts and lawn mowers. The models are done and the motorcycles already ride around town, so next up is the work on them.
 - **No Questions**, the back alley, and **The Cooler**, the police station. See the next part.
 - **Wing It**, the airport. One day it should fly you to other cities.
 - **Grease & Gravy**, the diner. It'll do something. I'm still working out what.
@@ -25,6 +20,7 @@ If you've clicked around the island, you've seen that some places aren't open ye
 - **Holding stolen goods.** If you have the storage, somebody will pay you well to not ask what's in it.
 - **Raids.** Get too dirty and the police come to have a look around.
 - **Cutting corners.** Do a job properly, or do it cheap and hope the customer never finds out. Sometimes they will, and it'll cost you.
+- **Lawsuits.** Cheat the wrong customer and you could end up in court. Lose badly enough and it can bankrupt you and end your run.
 - **Break-ins and security.** You can get robbed, so you can also hire someone to stop that.
 - **Heists.** The big one: a crew, a plan and fast cars. They'll get their own music too.
 
@@ -50,7 +46,7 @@ These need a server and accounts, so they're a much bigger job than they look.
 
 ## Other places to play
 
-- **Android.** It needs touch controls and bigger buttons first, and I want the PC version to feel right before I start.
+- **Android.** Touch controls and bigger buttons are in the settings already, but nobody has tried them on a real phone yet. I want the PC version to feel right before I start.
 
 ## Maybe
 
