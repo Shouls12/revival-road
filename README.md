@@ -44,14 +44,16 @@ Windows might say it doesn't recognize the app. That's because the game isn't si
 
 After that the game updates itself. When there's a new version, a small card shows up on the left. Your shop is saved separately, so updating won't touch it.
 
+**On Windows with 0.2.0 or 0.3.0?** Those two can miss updates on some PCs. If no card shows up, download the newest zip once and unzip it over the old folder. Your shop stays as it is.
+
 ## Is it safe?
 
-Fair question. You're downloading an unsigned game from a stranger. So I put both programs from version 0.3.0 through VirusTotal, which runs them past dozens of virus scanners. On December 31, 2026 it said:
+Fair question. You're downloading an unsigned game from a stranger. So I put both programs from version 0.3.1 through VirusTotal, which runs them past dozens of virus scanners. On January 1, 2027 it said:
 
 | Program | Flagged by | SHA-256 |
 | --- | --- | --- |
-| Windows, `RevivalRoad.exe` | [2 of 69](https://www.virustotal.com/gui/file/4899576b418e3a7310d142910467e8be1cb068259e3a29507983042407a46b4c) | `4899576b418e3a7310d142910467e8be1cb068259e3a29507983042407a46b4c` |
-| Linux, `RevivalRoad.x86_64` | [0 of 64](https://www.virustotal.com/gui/file/dee757c211d5b675bbba1b5feddf58d5ff6e11be4fab1f4c7f3616b25774041a) | `dee757c211d5b675bbba1b5feddf58d5ff6e11be4fab1f4c7f3616b25774041a` |
+| Windows, `RevivalRoad.exe` | [2 of 69](https://www.virustotal.com/gui/file/ea49cb860ed719d6f3428edcb60a469d3e35e20b05869a3184fc37ea70c32ed7) | `ea49cb860ed719d6f3428edcb60a469d3e35e20b05869a3184fc37ea70c32ed7` |
+| Linux, `RevivalRoad.x86_64` | [0 of 64](https://www.virustotal.com/gui/file/c01b57ba5c6a6ade1420967183a0b2ae2ef34ac88be0aa7d2fea141972fc1b09) | `c01b57ba5c6a6ade1420967183a0b2ae2ef34ac88be0aa7d2fea141972fc1b09` |
 
 About those two on Windows: Gridinsoft says "Trojan.Heur!" and Trapmine says "Malicious.high.ml.score". Neither names a known virus. The first goes by suspicious-looking patterns, the second is a machine-learning guess. I compared the program with the official Godot 4.8 one it's built on, and the engine code is identical. What's different is the icon, the name and version, and the game itself. So I think they're false alarms, but a scan can't prove a game is safe, and neither can I. Have a look and decide for yourself.
 
