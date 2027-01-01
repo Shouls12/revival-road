@@ -6,8 +6,7 @@ I update this page with every new version.
 
 ## Finished, coming in the next update
 
-- **Day and night.** A full day takes 20 minutes. The shop never closes, and the streetlights, windows and signs come on after dark.
-- **Weather and seasons.** Rain, storms, fog and snow. The trees change with the seasons and so does the traffic: more 4WD in the snow, and nobody takes the convertible out. You can switch it off if you just want sunshine.
+Nothing is waiting right now. Day and night, weather and seasons, busier streets and heavy trucks all went into the latest version.
 
 ## Opening the closed places in town
 

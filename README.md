@@ -22,6 +22,14 @@ There's also a whole island out there, with 400 different cars driving around on
 
 ![A car show at Polish Park](screenshots/car-show.png)
 
+The island keeps its own time. A full day takes 20 minutes, and after dark the streetlights, windows and signs come on. The shop never closes. The weather turns too: rain, storms, fog and snow, with trees that change through the seasons. People drive differently in it, so expect more 4WD in the snow and no convertibles. If you only want sunshine, you can switch the weather off.
+
+![The island after dark](screenshots/night.png)
+
+![The same streets in the snow](screenshots/snow.png)
+
+The streets are busier than they used to be. Traffic keeps to the lights, the police and the garbage truck make their rounds, and once you own a heavy-duty lift, big trucks start pulling in with jobs of their own.
+
 The rare currency is the gold 10mm socket, since nobody has ever managed to hold on to a normal one. You can only earn it by playing. There's nothing to buy, and the ads are fake ones for businesses in town.
 
 You'll also meet Ratchet. Ratchet has opinions. You can switch Ratchet off in the settings, but it feels a bit rude.
@@ -38,12 +46,12 @@ After that the game updates itself. When there's a new version, a small card sho
 
 ## Is it safe?
 
-Fair question. You're downloading an unsigned game from a stranger. So I put both programs from version 0.2.0 through VirusTotal, which runs them past dozens of virus scanners. On December 31, 2026 it said:
+Fair question. You're downloading an unsigned game from a stranger. So I put both programs from version 0.3.0 through VirusTotal, which runs them past dozens of virus scanners. On December 31, 2026 it said:
 
 | Program | Flagged by | SHA-256 |
 | --- | --- | --- |
-| Windows, `RevivalRoad.exe` | [2 of 69](https://www.virustotal.com/gui/file/fa56399d37d60e9f69b7e3244a7cd53bb6b575bee1cf759ffb6dada39cee453a) | `fa56399d37d60e9f69b7e3244a7cd53bb6b575bee1cf759ffb6dada39cee453a` |
-| Linux, `RevivalRoad.x86_64` | [0 of 63](https://www.virustotal.com/gui/file/3bc22c48927c88c8e3138fb54f6ead02354c5bb99147f0d9d68147bad8c035fb) | `3bc22c48927c88c8e3138fb54f6ead02354c5bb99147f0d9d68147bad8c035fb` |
+| Windows, `RevivalRoad.exe` | [2 of 69](https://www.virustotal.com/gui/file/4899576b418e3a7310d142910467e8be1cb068259e3a29507983042407a46b4c) | `4899576b418e3a7310d142910467e8be1cb068259e3a29507983042407a46b4c` |
+| Linux, `RevivalRoad.x86_64` | [0 of 64](https://www.virustotal.com/gui/file/dee757c211d5b675bbba1b5feddf58d5ff6e11be4fab1f4c7f3616b25774041a) | `dee757c211d5b675bbba1b5feddf58d5ff6e11be4fab1f4c7f3616b25774041a` |
 
 About those two on Windows: Gridinsoft says "Trojan.Heur!" and Trapmine says "Malicious.high.ml.score". Neither names a known virus. The first goes by suspicious-looking patterns, the second is a machine-learning guess. I compared the program with the official Godot 4.8 one it's built on, and the engine code is identical. What's different is the icon, the name and version, and the game itself. So I think they're false alarms, but a scan can't prove a game is safe, and neither can I. Have a look and decide for yourself.
 
